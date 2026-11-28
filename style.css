@@ -1,0 +1,152 @@
+ body {
+      font-family: Arial, sans-serif;
+      }
+
+.navbar {
+        background-color: #fce4d6;
+        position: fixed;
+        top: 0;
+        width: 100%;
+        }
+
+.navbar-brand {
+      color: brown;
+      font-size: 25px;
+      font-weight: bold;
+       margin-left: -50px;
+        transition: transform 0.5s;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.1);
+}
+
+.navbar-nav {
+    margin-right: -50px;
+}
+.nav-link {
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: brown;
+    transform: translateY(-5px);
+}
+
+.home {
+      background-color: #fff2e6;
+      padding: 170px 20px;
+      text-align: left;
+      }
+
+.home-content h1 {
+    color: brown;
+    margin-bottom: 20px;
+}
+
+
+.home h5 {
+        color: brown;
+        font-size: 45px;
+         margin-bottom: 20px;
+         /* animation: move 2s; */
+        }
+
+.home p {
+        font-size: 18px;
+         margin-bottom: 30px;
+        }
+
+.home img {
+      transition: transform 0.5s; 
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px; 
+     /* animation: float 3s infinite ease-in-out; */
+       padding-left: 55px;
+}
+
+.home img:hover {
+    transform: scale(1.05);
+}
+
+.section {
+        padding: 60px 20px;
+        text-align: center;
+        }
+
+.about {
+        background-color: #fffaf5;
+         padding: 170px 20px;
+        }
+
+.services {
+        background-color: #fce4d6;
+         padding: 150px 20px;
+        
+
+        }
+
+.service-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            transition: transform 0.5s;
+        }
+.service-card:hover {
+    transform: translateY(-15px);
+}
+.service-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+.gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            transition: transform 0.5s;
+        }
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+.contact {
+        background-color: #fff2e6;
+        }
+
+.footer {
+        background-color: brown;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        }
+
+.btn-pet {
+        background-color: brown;
+        color: white;
+         transition: transform 0.3s;
+        }
+
+.btn-pet:hover {
+            background-color: #743b20;
+            color: white;
+            transform: scale(1.1);
+        }
+
+
+@keyframes move {
+    from {
+        transform: translateY(50px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
